@@ -1,0 +1,13 @@
+# build outputs
+bin/
+*.exe
+*.obj
+*.pdb
+
+# persisted data
+data/*.db
+
+# temp files
+*.tmp
+_in.txt
+_out*.txt
