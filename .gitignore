@@ -11,3 +11,6 @@ data/*.db
 *.tmp
 _in.txt
 _out*.txt
+
+# local assistant/editor config (do not commit)
+.claude/
