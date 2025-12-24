@@ -76,9 +76,4 @@ cl /nologo /I include /Fe:bin\train_booking.exe /Fo:bin\ ^
 
 - 菜单 `9. 查看所有订单(管理员)` 仅对 **用户名为 `admin`** 的账号开放。
 
-## Git 建议
 
-- 已提供 `.gitignore` 忽略 `bin/`、`data/*.db` 等运行产物，避免污染仓库。
-- 如果你当前仓库还没有首个提交，可以执行：
-  - `git add .`
-  - `git commit -m "init: train booking system"`
